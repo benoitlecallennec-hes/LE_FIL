@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dsaf3jw41cfhxm5zas
 title: Les plongements positionnels des LLM expliqués, de GPT-2 à RoPE et NoPE
 date: 2026-11-15T12:10:37.000Z
 source: Sebastian Raschka

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09ea58b55116kxzspqw
 title: "fast_float : des indices de performance pour aider le parseur de nombres"
 date: 2026-11-10T12:44:09.000Z
 source: lemire.me

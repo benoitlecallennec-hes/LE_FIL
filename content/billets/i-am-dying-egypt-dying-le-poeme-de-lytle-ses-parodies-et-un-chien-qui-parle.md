@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0byxx4r4q4et1xbv17q
 title: "« I am dying, Egypt, dying » : le poème de Lytle, ses parodies et un chien qui parle"
 date: 2026-11-23T00:01:00.000Z
 source: Arthur O'Dwyer

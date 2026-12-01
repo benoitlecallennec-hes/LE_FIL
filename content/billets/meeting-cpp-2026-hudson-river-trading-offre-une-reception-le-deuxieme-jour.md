@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0ej9ejsazxbn158wj8e
 title: "Meeting C++ 2026 : Hudson River Trading offre une réception le deuxième jour"
 date: 2026-11-17T15:40:16.000Z
 source: meetingcpp.com

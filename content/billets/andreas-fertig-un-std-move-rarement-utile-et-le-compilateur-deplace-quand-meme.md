@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04t1s1n0j7r7xn60t4n
 title: "Andreas Fertig : un `std::move` rarement utile, et le compilateur déplace quand même"
 date: 2026-11-23T21:46:23.000Z
 source: isocpp.org

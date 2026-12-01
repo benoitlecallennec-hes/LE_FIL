@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0g5kc4zfc3cv8s5c8p7
 title: Pourquoi un fine-tuning dure plus longtemps que ne le prédit le calcul des FLOPs
 date: 2026-11-18T18:53:43.000Z
 source: Hugging Face Blog

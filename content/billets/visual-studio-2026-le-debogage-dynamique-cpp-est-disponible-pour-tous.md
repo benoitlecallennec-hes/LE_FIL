@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0k3nkgq869wske9ecme
 title: "Visual Studio 2026 : le débogage dynamique C++ est disponible pour tous"
 date: 2026-11-12T16:49:13.000Z
 source: Microsoft C++ Team Blog

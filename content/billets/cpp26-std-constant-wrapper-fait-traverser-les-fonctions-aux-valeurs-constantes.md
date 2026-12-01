@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07b5wajez572038pk54
 title: "C++26 : `std::constant_wrapper` fait traverser les fonctions aux valeurs constantes"
 date: 2026-11-03T23:00:00.000Z
 source: sandordargo.com

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bhs3v9b8krdxctz78p
 title: "Hugging Face présente les harness adapters : des LoRA entraînés par RL pour adapter un modèle à son agent de code"
 date: 2026-11-20T00:00:00.000Z
 source: Hugging Face Blog

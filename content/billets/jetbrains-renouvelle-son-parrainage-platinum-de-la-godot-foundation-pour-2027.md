@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0cr8skh2cjecsw9wdct
 title: JetBrains renouvelle son parrainage Platinum de la Godot Foundation pour 2027
 date: 2026-11-10T12:00:00.000Z
 source: godotengine.org

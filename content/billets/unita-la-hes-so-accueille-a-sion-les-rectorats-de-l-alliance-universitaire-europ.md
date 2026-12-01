@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jnyck30mdxzwe3sat5
 title: "UNITA : la HES-SO accueille à Sion les rectorats de l'alliance universitaire européenne"
 date: 2026-11-23T07:39:59.000Z
 source: "Flux RSS HES-SO: Actualités"

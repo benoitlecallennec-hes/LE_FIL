@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0d4shwvm9v5rzmv2t72
 title: Khronos ouvre un serveur Discord dédié au calcul GPU (SYCL et OpenCL)
 date: 2026-11-12T17:00:00.000Z
 source: khronos.org

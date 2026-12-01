@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dy5sct4v9pjh08ef1q
 title: Les tests par simulation déterministe, pour rendre rejouables les pannes des systèmes distribués
 date: 2026-11-17T14:33:00.000Z
 source: martinfowler.com

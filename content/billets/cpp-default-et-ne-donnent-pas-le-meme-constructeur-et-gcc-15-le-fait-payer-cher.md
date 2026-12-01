@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06sgss9c3t04x5d9xfj
 title: "C++ : `= default` et `{}` ne donnent pas le même constructeur, et GCC 15 le fait payer cher"
 date: 2026-11-02T12:48:59.000Z
 source: lemire.me

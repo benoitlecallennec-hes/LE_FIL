@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09m03y4wybc1eycjqkq
 title: "Fragments de Martin Fowler : l'IA en entreprise, les data centers et le coût des tokens"
 date: 2026-11-10T14:30:00.000Z
 source: martinfowler.com

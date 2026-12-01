@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dbyk3ng379f9j8mak6
 title: Ladybird, le navigateur écrit presque entièrement à la main, publie sa première alpha
 date: 2026-11-23T21:46:35.000Z
 source: Simon Willison

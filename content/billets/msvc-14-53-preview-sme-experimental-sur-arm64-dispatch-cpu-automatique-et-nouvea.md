@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0f13pyc5rqyneedpf22
 title: "MSVC 14.53 Preview : SME expérimental sur ARM64, dispatch CPU automatique et nouveaux contrôles d'extensions"
 date: 2026-11-13T18:12:10.000Z
 source: Microsoft C++ Team Blog

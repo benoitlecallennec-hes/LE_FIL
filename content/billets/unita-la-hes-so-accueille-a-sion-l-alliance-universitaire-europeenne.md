@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jj7ftf9tqc33z0bxyd
 title: "UNITA : la HES-SO accueille à Sion l'alliance universitaire européenne"
 date: 2026-11-23T07:39:59.000Z
 source: "Flux RSS HES-SO: Actualités de la recherche"

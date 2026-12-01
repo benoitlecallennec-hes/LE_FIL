@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0a745njr2tpv6dnsdgn
 title: GLM-5.4 de Z.ai adopte une architecture de transformer en boucle pour le code
 date: 2026-11-23T23:40:49.000Z
 source: Simon Willison

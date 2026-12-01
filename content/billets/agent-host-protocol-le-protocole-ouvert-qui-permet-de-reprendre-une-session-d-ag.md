@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc047r5byfd2b3wr4007g
 title: "Agent Host Protocol : le protocole ouvert qui permet de reprendre une session d'agent Copilot d'un appareil à l'autre"
 date: 2026-11-17T18:20:40.000Z
 source: The GitHub Blog

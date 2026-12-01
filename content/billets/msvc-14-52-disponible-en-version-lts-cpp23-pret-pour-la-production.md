@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0ezmwfw496qfnxc6esd
 title: "MSVC 14.52 disponible en version LTS : C++23 prêt pour la production"
 date: 2026-11-16T22:17:16.000Z
 source: Microsoft C++ Team Blog

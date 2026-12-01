@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04qefntkpmehx3nm6eh
 title: Andreas Fertig devient sponsor communautaire de Meeting C++ 2026
 date: 2026-11-18T13:48:54.000Z
 source: meetingcpp.com

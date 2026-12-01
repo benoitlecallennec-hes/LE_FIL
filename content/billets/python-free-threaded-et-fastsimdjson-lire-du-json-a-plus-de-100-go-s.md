@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0g86nk17wkvdjwtd177
 title: "Python free-threaded et fastsimdjson : lire du JSON à plus de 100 Go/s"
 date: 2026-11-14T14:53:50.000Z
 source: lemire.me

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc040x5k3c11b6aq27wf5
 title: 704 jeux de données ouverts sur le mouvement humain, recensés par une revue interdisciplinaire
 date: 2026-11-14T23:12:09.381Z
 source: Temitayo Olugbade, ACM Computing Surveys, 2022

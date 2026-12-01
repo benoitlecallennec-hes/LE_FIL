@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04g7bms3czbqqz5vqvb
 title: "Agents au long cours : l’exécution durable pour survivre aux pannes"
 date: 2026-11-10T14:10:00.000Z
 source: martinfowler.com

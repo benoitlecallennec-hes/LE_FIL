@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0cd50ptmagdqhcfy80d
 title: Is This Bug Pattern Even Possible Anymore?
 date: 2026-11-18T16:00:36.000Z
 source: Low Level

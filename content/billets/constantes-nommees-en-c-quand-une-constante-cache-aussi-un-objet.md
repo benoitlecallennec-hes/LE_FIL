@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06fvr4vf0dvgakzkawx
 title: "Constantes nommées en C : quand une constante cache aussi un objet"
 date: 2026-11-06T16:02:44.000Z
 source: Jens Gustedt

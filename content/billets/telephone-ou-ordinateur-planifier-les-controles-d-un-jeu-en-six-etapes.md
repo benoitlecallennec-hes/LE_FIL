@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0j423m876vk5kdqzkmf
 title: "Téléphone ou ordinateur : planifier les contrôles d'un jeu en six étapes"
 date: 2026-11-20T00:00:00.000Z
 source: Unity Blog

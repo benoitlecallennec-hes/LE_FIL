@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gpfd1zy8x8zzbvy4nk
 title: Roboauto (Brno) recrute un développeur C++20/23 pour la robotique et les véhicules autonomes
 date: 2026-11-12T15:40:36.000Z
 source: meetingcpp.com

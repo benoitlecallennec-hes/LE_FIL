@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0cxy6at5sw1pjz7bp9v
 title: "Jeu mobile et publicité : Unity voit 2027 comme l'année du basculement"
 date: 2026-11-18T00:00:00.000Z
 source: Unity Blog

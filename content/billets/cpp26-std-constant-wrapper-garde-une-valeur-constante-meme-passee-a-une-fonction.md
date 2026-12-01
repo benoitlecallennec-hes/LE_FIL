@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07d8mpg7heva9c27hgs
 title: "C++26 : `std::constant_wrapper` garde une valeur constante même passée à une fonction"
 date: 2026-11-15T22:36:05.000Z
 source: isocpp.org

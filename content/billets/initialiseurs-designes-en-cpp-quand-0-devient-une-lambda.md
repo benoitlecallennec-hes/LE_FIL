@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0c7qk4d7stw6rdwqd5y
 title: "Initialiseurs désignés en C++ : quand `[0]{}` devient une lambda"
 date: 2026-11-10T00:01:00.000Z
 source: Arthur O'Dwyer

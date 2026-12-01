@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0897rp2g7thbn2fa028
 title: "Daniel Lemire : tricher pour innover plutôt que réformer le système de l'intérieur"
 date: 2026-11-24T14:58:38.000Z
 source: lemire.me

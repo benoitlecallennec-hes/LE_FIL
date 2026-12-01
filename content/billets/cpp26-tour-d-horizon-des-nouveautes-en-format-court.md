@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07m3vk1gpdr848wa40p
 title: "C++26 : tour d'horizon des nouveautés en format court"
 date: 2026-11-12T15:00:13.000Z
 source: CppCon

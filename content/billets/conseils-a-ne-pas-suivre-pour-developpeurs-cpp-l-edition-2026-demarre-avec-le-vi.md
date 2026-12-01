@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06cycgd8mmxsbxsag3c
 title: "Conseils (à ne pas suivre) pour développeurs C++ : l'édition 2026 démarre avec le vibe coding"
 date: 2026-11-13T13:42:26.000Z
 source: isocpp.org

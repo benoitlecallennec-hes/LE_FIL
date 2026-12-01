@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0kmqg8qmyq80s3j3e1k
 title: "Vulkanised et RTSS 2027 : cinq jours sur Vulkan et les langages de shading à Courtrai"
 date: 2026-11-10T15:03:00.000Z
 source: khronos.org

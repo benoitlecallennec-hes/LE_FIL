@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0atg4g1kf5zk0a4b924
 title: Hackathon de 24 heures sur la durabilité à la HEG-Genève
 date: 2026-11-13T15:11:23.000Z
 source: "Flux RSS HES-SO: Actualités"

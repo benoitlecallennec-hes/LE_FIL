@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0an37caksvvbztpemq7
 title: "Graphics Programming Weekly n° 462 : path tracing temps réel, nouveautés DXR chez AMD et upscaling neuronal de textures"
 date: 2026-11-08T04:00:00.000Z
 source: Graphics Programming Weekly

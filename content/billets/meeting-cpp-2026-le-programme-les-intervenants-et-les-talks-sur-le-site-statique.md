@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0enfz79d1vadn56fs2x
 title: "Meeting C++ 2026 : le programme, les intervenants et les talks sur le site statique"
 date: 2026-11-10T18:21:31.000Z
 source: meetingcpp.com

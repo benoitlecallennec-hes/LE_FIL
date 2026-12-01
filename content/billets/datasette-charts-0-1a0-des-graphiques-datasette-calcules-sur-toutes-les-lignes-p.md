@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08h1khvdvsec60xkdes
 title: "datasette-charts 0.1a0 : des graphiques Datasette calculés sur toutes les lignes, pas seulement la page affichée"
 date: 2026-11-23T00:37:20.000Z
 source: Simon Willison

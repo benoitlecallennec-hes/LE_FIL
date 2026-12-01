@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0c1z5wh1np4kk8kdc0r
 title: IA-anxieux ? Science4All plaide pour une convention citoyenne sur l'IA
 date: 2026-11-23T16:00:14.000Z
 source: Science4All

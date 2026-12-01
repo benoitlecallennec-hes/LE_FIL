@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05ytr7a35a05yrtq19k
 title: "chipStar : faire tourner du code CUDA et HIP sur d'autres GPU via OpenCL et SPIR-V"
 date: 2026-11-10T14:13:00.000Z
 source: khronos.org

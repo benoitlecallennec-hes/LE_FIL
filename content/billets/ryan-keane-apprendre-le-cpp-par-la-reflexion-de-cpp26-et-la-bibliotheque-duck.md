@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gyyzpxbf4wcb8ka76d
 title: "Ryan Keane : apprendre le C++ par la réflexion de C++26 et la bibliothèque duck"
 date: 2026-11-02T16:29:50.000Z
 source: C++ Weekly

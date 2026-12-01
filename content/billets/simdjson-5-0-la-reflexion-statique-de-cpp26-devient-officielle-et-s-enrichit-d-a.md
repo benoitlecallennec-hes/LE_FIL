@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0hdv72pg5j04d03ydn9
 title: "simdjson 5.0 : la réflexion statique de C++26 devient officielle et s'enrichit d'annotations de sérialisation"
 date: 2026-11-16T21:49:47.000Z
 source: isocpp.org

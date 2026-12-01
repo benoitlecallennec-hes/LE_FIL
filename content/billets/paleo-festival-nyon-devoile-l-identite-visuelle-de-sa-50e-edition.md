@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fjgwv81m1r8vx7bj5n
 title: Paléo Festival Nyon dévoile l'identité visuelle de sa 50e édition
 date: 2026-11-19T10:44:24.000Z
 source: "Flux RSS HES-SO: Actualités"

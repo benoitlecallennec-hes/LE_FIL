@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc080r13w1dmk3pdf1rct
 title: "DaisyRose-27B : RadixArk affine Qwen3.8-27B par apprentissage par renforcement sur de longues tâches d'agent"
 date: 2026-11-18T19:54:56.000Z
 source: Hugging Face Blog

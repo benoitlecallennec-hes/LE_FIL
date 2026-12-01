@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0f5d67g5zjgpdn48e3r
 title: "MSVC Build Tools 14.52 : réassociation, boucles, SIMD ARM64 et inlining"
 date: 2026-11-17T18:23:46.000Z
 source: Microsoft C++ Team Blog

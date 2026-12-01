@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fzercrf9cme10nv3zq
 title: Pourquoi `34[arr]` est du C valide
 date: 2026-11-10T15:00:31.000Z
 source: Jacob Sorber

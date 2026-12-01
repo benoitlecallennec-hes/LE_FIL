@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0axrqg6ea03wdetd077
 title: "HE-Arc : séances d'information sur le CAS en Management et leadership de projet (niveau I)"
 date: 2027-05-13T00:00:00.000Z
 source: "Flux RSS HES-SO: Agenda"

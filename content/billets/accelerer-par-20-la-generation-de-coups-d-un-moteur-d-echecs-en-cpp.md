@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc043damnbsy28y1rttyp
 title: Accélérer par 20 la génération de coups d'un moteur d'échecs en C++
 date: 2026-11-14T15:00:10.000Z
 source: CppCon

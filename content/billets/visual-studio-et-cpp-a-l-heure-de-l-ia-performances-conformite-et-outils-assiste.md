@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0k7nheqcz3zbk6rxzcs
 title: "Visual Studio et C++ à l'heure de l'IA : performances, conformité et outils assistés"
 date: 2026-11-09T15:00:38.000Z
 source: CppCon

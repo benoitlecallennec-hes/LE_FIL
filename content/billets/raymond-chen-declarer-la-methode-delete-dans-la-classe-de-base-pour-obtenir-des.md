@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gf9r2p5wk164mdg4xa
 title: "Raymond Chen : déclarer la méthode `= delete` dans la classe de base pour obtenir des erreurs de compilation plus claires"
 date: 2026-11-20T21:45:56.000Z
 source: isocpp.org

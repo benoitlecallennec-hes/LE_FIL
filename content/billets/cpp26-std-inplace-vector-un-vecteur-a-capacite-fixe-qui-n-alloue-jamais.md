@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07hcwc9kvcj04v7bznq
 title: "C++26 : `std::inplace_vector`, un vecteur à capacité fixe qui n'alloue jamais"
 date: 2026-11-18T21:45:20.000Z
 source: isocpp.org

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0a2rewny8190bk3ac4q
 title: "Git : branches, fusion, rebase et réparation de l'historique"
 date: 2026-11-24T16:25:09.843Z
 source: Cours Génie logiciel

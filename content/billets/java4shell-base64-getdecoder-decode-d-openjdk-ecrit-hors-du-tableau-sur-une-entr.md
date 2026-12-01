@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0cmjvrdab1kkz2s4s4n
 title: "Java4Shell : `Base64.getDecoder().decode` d'OpenJDK écrit hors du tableau sur une entrée invalide"
 date: 2026-11-18T19:43:03.000Z
 source: lemire.me

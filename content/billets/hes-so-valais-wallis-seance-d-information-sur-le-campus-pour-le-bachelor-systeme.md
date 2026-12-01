@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0b7s6zebwqz6kcx83ms
 title: "HES-SO Valais-Wallis : séance d'information sur le campus pour le Bachelor Systèmes industriels"
 date: 2027-05-01T00:00:00.000Z
 source: "Flux RSS HES-SO: Agenda"

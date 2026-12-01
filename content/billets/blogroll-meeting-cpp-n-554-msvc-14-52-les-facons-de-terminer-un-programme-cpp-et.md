@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05mzv7rp5c7c5wczq9y
 title: "Blogroll Meeting C++ n° 554 : MSVC 14.52, les façons de terminer un programme C++ et llama.cpp 1.0"
 date: 2026-11-20T11:19:10.000Z
 source: meetingcpp.com

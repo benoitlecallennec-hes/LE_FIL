@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0ca1xm3cct4rzm7xdd6
 title: "Inkling 2 Mini : le transformer en boucle de Thinking Machines Lab s'installe sur les machines locales"
 date: 2026-11-20T00:00:00.000Z
 source: Hugging Face Blog

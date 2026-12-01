@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05hgf4fbxdc8bed327g
 title: "Blogroll Meeting C++ n° 553 : hazard pointers en C++26, Dynamic Debugging en version finale et six failles corrigées dans Qt"
 date: 2026-11-13T09:05:02.000Z
 source: meetingcpp.com

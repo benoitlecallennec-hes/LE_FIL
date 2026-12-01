@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0e7ch3y0t4j16259kra
 title: "Martin Fowler : faire générer un glossaire métier par un LLM pour aider les agents"
 date: 2026-11-12T14:15:00.000Z
 source: martinfowler.com

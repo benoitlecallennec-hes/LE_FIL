@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0b5ytxcap32ateyqegg
 title: "HES-SO Valais-Wallis : séance d'information en ligne sur le Bachelor Informatique et systèmes de communication"
 date: 2027-05-11T00:00:00.000Z
 source: "Flux RSS HES-SO: Agenda"

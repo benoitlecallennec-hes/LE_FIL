@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0hkqz37xqq86bf9ygev
 title: "Sortie terminal : rendre les lignes à temps sans payer le prix du line buffering"
 date: 2026-11-05T00:25:25.000Z
 source: nullprogram.com

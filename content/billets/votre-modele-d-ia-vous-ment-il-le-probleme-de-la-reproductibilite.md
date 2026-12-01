@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0kd5n7szs7425d6256k
 title: Votre modèle d'IA vous ment-il ? Le problème de la reproductibilité
 date: 2026-11-21T15:00:32.000Z
 source: CppCon

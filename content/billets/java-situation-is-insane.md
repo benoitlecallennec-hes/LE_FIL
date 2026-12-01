@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0cgydqqqwr71f37t8gb
 title: java situation is insane
 date: 2026-11-19T15:46:15.000Z
 source: Low Level

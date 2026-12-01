@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0eanxq3wqvnnz7fa5gg
 title: Matt Godbolt explique les opérations atomiques
 date: 2026-11-12T14:59:29.000Z
 source: Computerphile

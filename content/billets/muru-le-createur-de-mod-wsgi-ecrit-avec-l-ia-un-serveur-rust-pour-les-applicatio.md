@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fb3cr21z3qbqjpa020
 title: "Muru : le créateur de mod_wsgi écrit avec l'IA un serveur Rust pour les applications Python"
 date: 2026-11-21T23:56:28.000Z
 source: Simon Willison

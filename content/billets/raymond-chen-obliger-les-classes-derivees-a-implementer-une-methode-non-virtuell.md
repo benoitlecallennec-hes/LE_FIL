@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gkn3h507h4jhhc1wr6
 title: "Raymond Chen : obliger les classes dérivées à implémenter une méthode non virtuelle, sans la déclarer dans la classe de base"
 date: 2026-11-19T21:45:38.000Z
 source: isocpp.org

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0645zyz1wgdcqde3ep9
 title: CMake prend en charge SYCL comme langage natif, et SYCL 2020 Revision 13 introduit des en-têtes séparés
 date: 2026-11-12T18:11:00.000Z
 source: khronos.org

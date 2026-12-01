@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09hyjxqw3s7v3dfbm3t
 title: Fei-Fei Li peut-elle réinventer l'IA une seconde fois ? Welch Labs retrace le chemin d'ImageNet aux modèles de monde
 date: 2026-11-20T22:11:52.000Z
 source: Welch Labs

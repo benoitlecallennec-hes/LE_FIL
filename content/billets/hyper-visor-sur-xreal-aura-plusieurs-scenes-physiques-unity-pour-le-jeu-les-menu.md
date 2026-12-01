@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bs78pbh96b0q0g4deg
 title: "Hyper Visor sur XREAL AURA : plusieurs scènes physiques Unity pour le jeu, les menus et la pause"
 date: 2026-11-23T00:00:00.000Z
 source: Unity Blog

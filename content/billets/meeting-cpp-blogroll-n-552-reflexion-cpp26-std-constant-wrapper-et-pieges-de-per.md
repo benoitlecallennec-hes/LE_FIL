@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0erj9z0jzsz25g6xd2d
 title: "Meeting C++ Blogroll n° 552 : réflexion C++26, `std::constant_wrapper` et pièges de performance"
 date: 2026-11-06T17:15:45.000Z
 source: meetingcpp.com

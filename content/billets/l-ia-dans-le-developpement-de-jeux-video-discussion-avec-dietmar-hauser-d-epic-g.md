@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0d7kdzhbtx5eytn6ysg
 title: "L'IA dans le développement de jeux vidéo : discussion avec Dietmar Hauser, d'Epic Games"
 date: 2026-11-06T23:17:55.000Z
 source: Freya Holmér

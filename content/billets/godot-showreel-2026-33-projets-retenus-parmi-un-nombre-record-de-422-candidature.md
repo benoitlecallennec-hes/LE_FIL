@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0ajhn1fp8a7404grqby
 title: "Godot Showreel 2026 : 33 projets retenus parmi un nombre record de 422 candidatures"
 date: 2026-11-19T18:00:00.000Z
 source: godotengine.org

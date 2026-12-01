@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0618wrbdzvtk323qj67
 title: "Claude Ship : Anthropic confie à Claude la revue, la correction et l'approbation des pull requests"
 date: 2026-11-23T00:00:00.000Z
 source: claude.com

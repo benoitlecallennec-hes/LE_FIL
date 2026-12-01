@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0569qw1cbbj67f87rxc
 title: "Blender 5.3 introduit les projets : variables de chemins, bibliothèques d'assets et gestion des couleurs propres à chaque production"
 date: 2026-11-13T14:07:13.000Z
 source: Blender Developers Blog

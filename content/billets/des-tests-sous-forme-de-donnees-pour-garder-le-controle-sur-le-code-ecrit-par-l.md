@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0935znc3gzfevpm02h6
 title: Des tests sous forme de données pour garder le contrôle sur le code écrit par l'IA
 date: 2026-11-11T15:17:00.000Z
 source: martinfowler.com

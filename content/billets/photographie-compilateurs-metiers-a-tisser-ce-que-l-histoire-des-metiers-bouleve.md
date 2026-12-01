@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fsap97sreakjm3s332
 title: "Photographie, compilateurs, métiers à tisser : ce que l'histoire des métiers bouleversés dit de l'IA"
 date: 2026-11-10T23:00:00.000Z
 source: sandordargo.com

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0b3z8as8asdbz73mp0r
 title: "HES-SO : un forum sur l'enseignement supérieur face aux transitions, le 25 février 2027"
 date: 2026-11-05T15:14:48.000Z
 source: "Flux RSS HES-SO: Actualités"

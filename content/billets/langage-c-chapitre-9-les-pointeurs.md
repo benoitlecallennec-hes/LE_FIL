@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dh1s8n9zkbxqz5ase3
 title: "Langage C, chapitre 9 : les pointeurs"
 date: 2026-11-24T16:25:09.843Z
 source: Cours Langage C

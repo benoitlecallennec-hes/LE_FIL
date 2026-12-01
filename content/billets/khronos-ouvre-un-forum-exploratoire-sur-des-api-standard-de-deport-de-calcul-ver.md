@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0d01cahfp3hketzfwm3
 title: Khronos ouvre un forum exploratoire sur des API standard de déport de calcul vers le cloud et l'edge
 date: 2026-11-12T14:49:00.000Z
 source: khronos.org

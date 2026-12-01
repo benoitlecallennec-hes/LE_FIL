@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08mad032mmq0x3yevnr
 title: "datasette-charts 0.2a0 : Datasette Agent sait maintenant tracer des graphiques à la demande"
 date: 2026-11-24T04:24:29.000Z
 source: Simon Willison

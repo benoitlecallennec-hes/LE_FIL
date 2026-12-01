@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07qe1ny39y040af12f5
 title: "CppCon 2026 : le compte rendu de Microsoft, entre C++23 dans MSVC, réflexion et IA"
 date: 2026-11-14T21:48:28.000Z
 source: isocpp.org

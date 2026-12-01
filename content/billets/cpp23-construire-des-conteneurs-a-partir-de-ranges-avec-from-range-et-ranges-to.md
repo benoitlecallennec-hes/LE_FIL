@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc072dmx2krys44r98zkb
 title: "C++23 : construire des conteneurs à partir de ranges avec `from_range` et `ranges::to`"
 date: 2026-11-09T16:29:58.000Z
 source: C++ Weekly

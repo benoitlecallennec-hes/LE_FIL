@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0hq8hy8mnzsv1z731tv
 title: "Sovereign Tower : un RPG narratif de gestion de la Table ronde développé avec Godot"
 date: 2026-11-06T14:00:00.000Z
 source: godotengine.org

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc03w50me5w5fkc5bzee4
 title: "180 milliards de paramètres dans 32 Go de RAM : Transformers charge les experts MoE depuis le disque"
 date: 2026-11-18T00:00:00.000Z
 source: Hugging Face Blog

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0je4zz3y2yzb2gp91z6
 title: Une simulation temps réel en C++23, CUDA et Unreal Engine
 date: 2026-11-17T15:00:05.000Z
 source: CppCon

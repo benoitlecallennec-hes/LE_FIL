@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dekc06033xnxeyznz4
 title: "Langage C, chapitre 10 : l'allocation dynamique de mémoire"
 date: 2026-11-24T16:25:09.843Z
 source: Cours Langage C
@@ -15,9 +16,12 @@ takeaways:
   - Chaque `malloc` se teste contre `NULL` et se termine par un `free`, sinon le programme fuit de la mémoire.
   - Un tableau `int [2][3]` est contigu en mémoire et devient un `int (*)[3]` dans une expression, pas un `int **`.
   - "Une matrice dynamique `int **` s'alloue ligne par ligne et se libère dans l'ordre inverse : les lignes d'abord, puis le tableau de pointeurs."
-status: rejected
-draft: true
-featured: false
+status: published
+featured: true
+edition: 2026-W49
+notions:
+  - Allocation dynamique
+  - Tableaux 2D dynamiques
 ---
 Le chapitre comprend des slides, un squelette `chap10.c` à compléter pendant le cours, huit exemples commentés (10.01 à 10.08) et une série d'exercices. Le squelette fait afficher des tailles avec `sizeof` et lire dix phrases avec `fgets`, d'abord dans un tableau statique puis dans un tableau alloué dynamiquement. Il demande aussi d'allouer 4000 `char` avec `malloc` et d'observer ce qui se passe si l'on oublie d'inclure `<stdlib.h>`. Chaque exemple est compilé avec `gcc -Wall -Wextra -Wpedantic -Werror -std=c23`.
 

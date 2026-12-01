@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0f868pcnvxcyzy2zgk2
 title: "MSVC v14.52 : les nouveautés C++23 arrivent dans le compilateur de Microsoft"
 date: 2026-11-10T15:00:07.000Z
 source: CppCon

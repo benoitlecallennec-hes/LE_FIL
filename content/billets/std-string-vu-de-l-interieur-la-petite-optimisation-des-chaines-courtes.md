@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0hy152pccg9azcx48jw
 title: "`std::string` vu de l'intérieur : la petite optimisation des chaînes courtes"
 date: 2026-11-09T15:18:10.000Z
 source: meetingcpp.com

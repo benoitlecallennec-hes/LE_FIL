@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07vj37f4n5zx8d01sgs
 title: "CppCon 2026 : Ruslan Arutyunyan reprend la sémantique de déplacement depuis les bases"
 date: 2026-11-18T15:00:03.000Z
 source: CppCon

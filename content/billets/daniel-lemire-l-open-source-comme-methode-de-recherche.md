@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0867ac3g1ny7fjp7hhw
 title: "Daniel Lemire : l'open source comme méthode de recherche"
 date: 2026-11-04T12:48:24.000Z
 source: lemire.me

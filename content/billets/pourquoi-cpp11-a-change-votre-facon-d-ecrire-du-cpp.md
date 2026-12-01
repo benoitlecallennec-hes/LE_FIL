@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0g2rmemhyqxspb5hpfq
 title: Pourquoi C++11 a changé votre façon d'écrire du C++
 date: 2026-11-19T15:00:19.000Z
 source: CppCon

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0a520fz314kpdxv1xd6
 title: GitHub publie Replica et un cadre open source pour l'accessibilité des projets
 date: 2026-11-19T16:00:00.000Z
 source: The GitHub Blog

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04x87pck6hfdxppc87b
 title: Are microVMs Better Than Docker Containers?
 date: 2026-11-19T15:37:24.000Z
 source: Low Level

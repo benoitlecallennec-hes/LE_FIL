@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dq1sy9xvkne76jkdbt
 title: "Les contrats de données : décrire un jeu de données comme on décrit une API"
 date: 2026-11-18T14:02:00.000Z
 source: martinfowler.com

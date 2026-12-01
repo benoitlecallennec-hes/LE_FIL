@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gshheb85shw4t5ng2b
 title: "RoboTrack : Ai2 publie un banc d'essai et 15 millions de trajectoires synthétiques pour le suivi de points en manipulation robotique"
 date: 2026-11-23T17:20:37.000Z
 source: Hugging Face Blog

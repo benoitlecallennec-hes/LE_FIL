@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04kd2t0v7kp0gfwa050
 title: Andrea Ridolfi prendra la tête du domaine Ingénierie et Architecture de la HES-SO
 date: 2026-11-19T08:00:00.000Z
 source: "Flux RSS HES-SO: Actualités"

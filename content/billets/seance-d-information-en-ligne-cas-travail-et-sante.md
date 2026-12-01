@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0h5rker0z5q3way0qb1
 title: "Séance d’information en ligne : CAS Travail et Santé"
 date: 2027-04-29T00:00:00.000Z
 source: "Flux RSS HES-SO: Agenda"

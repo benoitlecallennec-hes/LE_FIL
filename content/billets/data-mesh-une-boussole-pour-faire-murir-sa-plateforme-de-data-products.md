@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08cr9ry15k83cm0m2rz
 title: "Data mesh : une boussole pour faire mûrir sa plateforme de data products"
 date: 2026-11-05T14:11:00.000Z
 source: martinfowler.com

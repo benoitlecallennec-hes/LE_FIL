@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fpyhm602y4jrqmh51e
 title: Philomatics recommande de passer au monorepo
 date: 2026-11-14T19:58:56.063Z
 source: Philomatics

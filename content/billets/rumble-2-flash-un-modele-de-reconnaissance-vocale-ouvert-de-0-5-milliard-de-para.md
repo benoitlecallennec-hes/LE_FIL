@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gwb6yx9p5aehe1peqw
 title: "Rumble-2-Flash : un modèle de reconnaissance vocale ouvert de 0,5 milliard de paramètres pour plus de 40 langues"
 date: 2026-11-18T00:00:00.000Z
 source: Hugging Face Blog

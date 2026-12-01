@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc04cdjadc2z4c6440gpp
 title: "Agent skills : écrire une compétence une fois et la réutiliser avec n'importe quel agent"
 date: 2026-11-12T22:54:52.000Z
 source: The GitHub Blog

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08qg3mhaek5mk3d327b
 title: "Décoder les pièces jointes base64 : un classement des langages selon leur vitesse, avec un facteur trente entre les extrêmes"
 date: 2026-11-20T12:37:52.000Z
 source: lemire.me

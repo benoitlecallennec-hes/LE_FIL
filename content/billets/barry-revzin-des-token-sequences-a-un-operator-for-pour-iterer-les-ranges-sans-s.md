@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc050kezvwejymqdz9m1t
 title: "Barry Revzin : des token sequences à un `operator for` pour itérer les ranges sans surcoût"
 date: 2026-11-04T06:00:00.000Z
 source: Barry Revzin

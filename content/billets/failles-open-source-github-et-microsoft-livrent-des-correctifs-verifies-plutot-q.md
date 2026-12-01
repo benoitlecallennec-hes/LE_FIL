@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09cvzsjjr8gefwde1e2
 title: "Failles open source : GitHub et Microsoft livrent des correctifs vérifiés plutôt que des rapports d'IA bruts"
 date: 2026-11-17T18:29:29.000Z
 source: The GitHub Blog

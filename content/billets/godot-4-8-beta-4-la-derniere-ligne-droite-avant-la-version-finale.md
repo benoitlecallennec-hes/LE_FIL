@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0afd6qg1qrtgbyp0qwp
 title: "Godot 4.8 beta 4 : la dernière ligne droite avant la version finale"
 date: 2026-11-18T12:00:00.000Z
 source: godotengine.org

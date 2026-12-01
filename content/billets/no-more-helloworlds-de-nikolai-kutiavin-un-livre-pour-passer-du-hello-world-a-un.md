@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fdhg5bb1bh6d5y6yav
 title: "« No More Helloworlds » de Nikolai Kutiavin : un livre pour passer du hello world à une vraie application C++"
 date: 2026-11-19T23:00:00.000Z
 source: sandordargo.com

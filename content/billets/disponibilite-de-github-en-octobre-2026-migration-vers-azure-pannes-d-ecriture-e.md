@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0961fy7wg3hresn6q5a
 title: "Disponibilité de GitHub en octobre 2026 : migration vers Azure, pannes d'écriture et tempêtes de reconnexion"
 date: 2026-11-13T00:20:16.000Z
 source: The GitHub Blog

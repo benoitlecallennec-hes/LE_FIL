@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0e1efr8b5y56256nyav
 title: Levent Alpöge annonce une preuve de l'hypothèse de Riemann obtenue avec Claude
 date: 2026-11-20T16:30:48.000Z
 source: Simon Willison

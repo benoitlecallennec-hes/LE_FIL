@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bftrwrbbvehnvmthye
 title: Hugging Face explique comment construire et maintenir une évaluation d'agents
 date: 2026-11-23T00:00:00.000Z
 source: Hugging Face Blog

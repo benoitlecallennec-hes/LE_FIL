@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08t953c9ftnp66k2ggr
 title: Des arguments nommés en C grâce aux initialiseurs désignés
 date: 2026-11-16T00:01:00.000Z
 source: Arthur O'Dwyer

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06p01k777kw6r94evfr
 title: "Copilot CLI : le serveur de langage C++ de Microsoft configure tout seul les projets MSBuild"
 date: 2026-11-10T17:02:48.000Z
 source: Microsoft C++ Team Blog

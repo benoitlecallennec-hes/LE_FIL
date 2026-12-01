@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jbad2m6p99xcmbf891
 title: "Type punning en C++ : les rares cas où `reinterpret_cast` est légal"
 date: 2026-11-12T19:01:55.000Z
 source: isocpp.org

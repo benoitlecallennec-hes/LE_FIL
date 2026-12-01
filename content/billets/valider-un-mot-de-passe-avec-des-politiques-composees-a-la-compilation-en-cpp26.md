@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0k0x8rqb1nm1jsevyh8
 title: Valider un mot de passe avec des politiques composées à la compilation en C++26
 date: 2026-11-07T00:58:32.000Z
 source: isocpp.org

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jt49371bdymzcbmky6
 title: "Unity Industry Summit Munich 2026 : IA, robotique et données 3D au service de l'industrie"
 date: 2026-11-20T00:00:00.000Z
 source: Unity Blog

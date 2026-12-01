@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0hg6p2v7ymvvt36ptw1
 title: Simon Willison harmonise l'apparence des listes `<select>` dans Chrome, Safari et Firefox
 date: 2026-11-22T19:45:06.000Z
 source: Simon Willison

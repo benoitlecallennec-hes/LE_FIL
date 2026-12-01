@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0831rqpap2dzce38by0
 title: "Daniel Lemire : l'IA élargit le « rayon cognitif » du développeur"
 date: 2026-11-16T16:51:07.000Z
 source: lemire.me

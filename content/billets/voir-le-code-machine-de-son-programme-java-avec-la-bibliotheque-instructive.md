@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0kat7404gwcy1667h1y
 title: Voir le code machine de son programme Java avec la bibliothèque instructive
 date: 2026-11-23T13:00:38.000Z
 source: lemire.me

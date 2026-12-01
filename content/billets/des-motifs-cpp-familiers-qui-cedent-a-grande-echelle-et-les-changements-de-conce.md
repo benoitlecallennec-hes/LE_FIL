@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0909vmny7cnmy15qy90
 title: Des motifs C++ familiers qui cèdent à grande échelle, et les changements de conception qui les évitent
 date: 2026-11-23T15:00:23.000Z
 source: CppCon

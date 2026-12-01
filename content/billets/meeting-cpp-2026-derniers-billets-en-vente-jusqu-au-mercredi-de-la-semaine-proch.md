@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0egmgv8crfgmz2pata5
 title: "Meeting C++ 2026 : derniers billets en vente jusqu'au mercredi de la semaine prochaine"
 date: 2026-11-18T14:00:10.000Z
 source: meetingcpp.com

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0a03v77ce7d1j802eky
 title: Générer en une nanoseconde les coups du fou, de la tour et de la dame grâce aux magic bitboards
 date: 2026-11-13T15:00:05.000Z
 source: CppCon

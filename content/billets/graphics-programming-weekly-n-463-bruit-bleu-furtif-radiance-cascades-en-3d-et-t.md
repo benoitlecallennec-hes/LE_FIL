@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0aqftff3eq74m53te2r
 title: "Graphics Programming Weekly n° 463 : bruit bleu furtif, radiance cascades en 3D et textures neuronales"
 date: 2026-11-15T04:00:00.000Z
 source: Graphics Programming Weekly

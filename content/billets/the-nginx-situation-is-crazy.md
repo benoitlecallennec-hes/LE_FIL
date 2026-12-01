@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0j84dzkmzmy4a6vch4b
 title: the nginx situation is crazy
 date: 2026-11-20T17:19:19.000Z
 source: Low Level

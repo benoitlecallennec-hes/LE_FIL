@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0j15ap7t3tqe1rcw9cw
 title: "Store forwarding : quand une lecture plus large qu'une écriture coûte cher"
 date: 2026-11-05T13:06:20.000Z
 source: lemire.me

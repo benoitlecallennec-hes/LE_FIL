@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05q1z7gy3aw6nchm7b7
 title: buildingSMART et Khronos s'allient pour rapprocher IFC et glTF
 date: 2026-11-02T15:57:00.000Z
 source: khronos.org

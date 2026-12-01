@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05ekkx7f95cwxjsmac0
 title: "Blender sur tablette : la feuille de route jusqu'à la sortie"
 date: 2026-11-18T12:45:12.000Z
 source: Blender Developers Blog

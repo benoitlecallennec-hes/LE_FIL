@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0677mnzj8mv864e76ny
 title: Comment un processus devient un démon sous Linux, exemple en C
 date: 2026-11-03T15:00:28.000Z
 source: Jacob Sorber

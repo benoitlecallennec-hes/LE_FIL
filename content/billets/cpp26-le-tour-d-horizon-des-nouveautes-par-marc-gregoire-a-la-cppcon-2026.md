@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc078t2nae5yp3gfnq0hf
 title: "C++26 : le tour d'horizon des nouveautés par Marc Gregoire à la CppCon 2026"
 date: 2026-11-11T15:00:06.000Z
 source: CppCon

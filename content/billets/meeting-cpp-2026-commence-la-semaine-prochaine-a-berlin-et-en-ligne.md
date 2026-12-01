@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0edj7xpk682dk7pyazh
 title: Meeting C++ 2026 commence la semaine prochaine, à Berlin et en ligne
 date: 2026-11-18T14:35:28.000Z
 source: isocpp.org

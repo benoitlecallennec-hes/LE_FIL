@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0e4ew088bhc0yfra0rw
 title: Manus devient sponsor Platinum de la Godot Foundation
 date: 2026-11-17T12:00:00.000Z
 source: godotengine.org

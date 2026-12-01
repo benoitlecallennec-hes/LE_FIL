@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bv6p7v421km783mt41
 title: "Hypothèse de Riemann généralisée : Ravi Vakil annonce dans l'urgence une preuve d'Alessandro Masullo, « entièrement humaine »"
 date: 2026-11-20T19:21:49.000Z
 source: Simon Willison

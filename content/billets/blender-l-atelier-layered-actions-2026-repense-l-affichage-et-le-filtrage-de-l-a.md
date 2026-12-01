@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc059drxzb0s8gr5a321j
 title: "Blender : l'atelier Layered Actions 2026 repense l'affichage et le filtrage de l'animation"
 date: 2026-11-03T10:37:30.000Z
 source: Blender Developers Blog

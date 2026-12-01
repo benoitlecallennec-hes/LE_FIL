@@ -5,21 +5,26 @@ tags:
   - id: c
     label: C
     match: [c, c23, c2y, c2x, c17, c standard, modern c]
+    # Sites searched first by « Approfondir » (Paillasse) for the notions of the week.
+    sources: [beej.us, cs50.harvard.edu, wiki.sei.cmu.edu (SEI CERT C), en.cppreference.com/w/c, open-std.org/jtc1/sc22/wg14, man7.org, diveintosystems.org, nullprogram.com, jvns.ca, Jacob Sorber (YouTube)]
   - id: cpp
     label: C++
     match: [c++, cpp, c++20, c++23, c++26, c26, cpp2, cppfront, msvc, cmake, vcpkg]
+    sources: [en.cppreference.com, learncpp.com, isocpp.org, isocpp.github.io/CppCoreGuidelines, cppstories.com, quuxplusone.github.io, sandordargo.com]
   - id: 3d
     label: 3D
     match: [3d, graphics, rendering, shader, shaders, unity, blender, vulkan, opengl, webgpu, animation, geometry nodes]
+    sources: [learnopengl.com, scratchapixel.com, catlikecoding.com, docs.unity3d.com, vulkan-tutorial.com, iquilezles.org]
   - id: git
-    label: Git
-    match: [git, github, gitlab, version control, source control, git workflow, merge, rebase, monorepo]
+    label: Génie logiciel
+    match: [git, github, gitlab, version control, source control, git workflow, merge, rebase, monorepo, génie logiciel, software engineering]
+    sources: [git-scm.com (Pro Git et documentation), learngitbranching.js.org, ohshitgit.com, martinfowler.com, jvns.ca, abseil.io/resources/swe-book, refactoring.guru, github.blog]
   - id: ia
     label: IA
     match: [ia, ai, artificial intelligence, intelligence artificielle, ai & ml, machine learning, deep learning, llm, llms, large language models, generative ai, generative-ai, genai, ai agents, agents, agentic ai, copilot, github copilot, claude, chatgpt]
   - id: autres
     label: Autres
-    match: [software engineering, engineering, open source, open source community, maintainers, security, infrastructure, developer skills, news & insights, teaching, tools]
+    match: [engineering, open source, open source community, maintainers, security, infrastructure, developer skills, news & insights, teaching, tools]
 
 # rank: 1 is the most trusted. A feed with a fixed `tag` skips category
 # matching: every billet it produces lands in that rubric.
@@ -40,7 +45,7 @@ feeds:
   - name: Cours Génie logiciel
     url: https://he-arc.github.io/2243.2-Genie_Logiciel/index.xml
     type: rss
-    tag: autres
+    tag: git
     lang: fr
     rank: 1
   - name: Cours Introduction à Unity

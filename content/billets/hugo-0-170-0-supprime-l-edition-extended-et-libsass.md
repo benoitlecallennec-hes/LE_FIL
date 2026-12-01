@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bk5knke1evsv6brgf3
 title: Hugo 0.170.0 supprime l'édition « extended » et LibSass
 date: 2026-11-13T16:09:01.000Z
 source: Hugo News

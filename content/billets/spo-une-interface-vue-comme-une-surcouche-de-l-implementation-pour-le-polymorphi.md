@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0ht42yjv5z38j938x5x
 title: "SPO : une interface vue comme une surcouche de l'implémentation pour le polymorphisme statique"
 date: 2026-11-11T00:59:48.000Z
 source: isocpp.org

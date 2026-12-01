@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc05vnm1wz8k2p2hmnjq2
 title: Can AI Make a Multiplayer Game?
 date: 2026-11-15T11:00:02.000Z
 source: The Cherno

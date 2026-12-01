@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fwrqfs19p06jgcc9yh
 title: "Pilote AMD Adrenalin 26.11.2 WHQL : OpenGL 4.6, Vulkan 1.4.359 et dix correctifs"
 date: 2026-11-13T12:49:14.000Z
 source: Geeks3D

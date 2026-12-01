@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0b0emfabws920z1yvxj
 title: "HES-SO : première journée de la recherche commune aux domaines Ingénierie & Architecture et Economie & Services"
 date: 2026-11-03T11:00:00.000Z
 source: "Flux RSS HES-SO: Actualités"

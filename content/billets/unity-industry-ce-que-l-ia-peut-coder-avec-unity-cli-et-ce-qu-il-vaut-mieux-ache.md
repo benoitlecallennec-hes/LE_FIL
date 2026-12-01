@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jrkhxsw3jzry7vgdbb
 title: "Unity Industry : ce que l'IA peut coder avec Unity CLI, et ce qu'il vaut mieux acheter"
 date: 2026-11-23T00:00:00.000Z
 source: Unity Blog

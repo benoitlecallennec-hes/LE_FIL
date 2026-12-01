@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0jxs0w14mmg65yffzpy
 title: "Unity Vector : relier les données MMP, Google Analytics et achats intégrés pour mieux cibler les joueurs"
 date: 2026-11-24T00:00:00.000Z
 source: Unity Blog

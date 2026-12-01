@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09qfhdy5ssty77khtj7
 title: "Fragments de Martin Fowler : un code sain coûte moins cher aux agents, et autres réflexions sur l'IA"
 date: 2026-11-20T18:38:00.000Z
 source: martinfowler.com

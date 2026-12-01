@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09t7c1ba65a9azmabep
 title: Freya Holmér discute maths, IA et art avec Grant Sanderson (3Blue1Brown)
 date: 2026-11-07T23:58:29.000Z
 source: Freya Holmér

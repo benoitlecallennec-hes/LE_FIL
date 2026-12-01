@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0c45g3rv1nhwgesz7hk
 title: IBM et Confluent branchent les modèles de séries temporelles Granite directement dans le flux de données
 date: 2026-11-18T15:00:23.000Z
 source: Hugging Face Blog

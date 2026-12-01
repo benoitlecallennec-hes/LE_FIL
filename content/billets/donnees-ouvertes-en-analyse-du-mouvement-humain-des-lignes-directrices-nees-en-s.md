@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0998ct3pxx5098dysyq
 title: "Données ouvertes en analyse du mouvement humain : des lignes directrices nées en Suisse"
 date: 2025-07-11T00:00:00.000Z
 source: Michelle C. Haas, 2025

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc07x77e2z3dvaw307f1m
 title: "CppCon 2026 vue par Sandor Dargo : C++26, horizon C++29 et omniprésence de l'IA"
 date: 2026-11-13T21:47:39.000Z
 source: isocpp.org

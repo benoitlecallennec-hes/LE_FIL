@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0kganj2jdczqatncgaz
 title: "Vulkan Video arrive dans les navigateurs : décodage sans copie dans Firefox 153, encodeur matériel pour Chromium"
 date: 2026-11-23T18:49:00.000Z
 source: khronos.org

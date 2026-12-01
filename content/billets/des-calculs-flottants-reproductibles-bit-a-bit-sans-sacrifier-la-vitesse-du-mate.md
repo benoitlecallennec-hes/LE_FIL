@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08x8s631bq40txd4n5y
 title: Des calculs flottants reproductibles bit à bit sans sacrifier la vitesse du matériel
 date: 2026-11-20T15:07:19.000Z
 source: CppCon

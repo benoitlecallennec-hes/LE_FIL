@@ -61,6 +61,11 @@
         </li>
         {{- end }}
       </ul>
+      {{- with .argos }}
+      <p class="course-week-argos"><span class="course-chip">S'entraîner</span> ARGOS :
+        {{ range $i, $id := . }}{{ if $i }} · {{ end }}<a href="https://github.com/HE-Arc/ARGOS/blob/main/.argos/exercises/{{ $id }}/README.fr.md">{{ $id | replaceRE `^ex_(\d+)_` "$1 " }}</a>{{ end }}
+      </p>
+      {{- end }}
     </div>
     {{- end }}
   </div>

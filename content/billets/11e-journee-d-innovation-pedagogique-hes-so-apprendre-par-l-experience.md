@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc03sbmf0f18zx5qeymsb
 title: "11e Journée d'innovation pédagogique HES-SO : apprendre par l'expérience"
 date: 2027-04-23T00:00:00.000Z
 source: "Flux RSS HES-SO: Agenda"

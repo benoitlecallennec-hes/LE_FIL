@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc09xa40t1bhy048hy00j
 title: "FurMark 2 : les classements des GPU en preset 3440×1440, sous OpenGL et Vulkan"
 date: 2026-11-10T13:00:31.000Z
 source: Geeks3D

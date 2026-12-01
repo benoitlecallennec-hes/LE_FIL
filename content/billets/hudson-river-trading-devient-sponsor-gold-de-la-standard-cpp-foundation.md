@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bcdpjm2npbe8ak83t8
 title: Hudson River Trading devient sponsor Gold de la Standard C++ Foundation
 date: 2026-11-18T22:08:24.000Z
 source: isocpp.org

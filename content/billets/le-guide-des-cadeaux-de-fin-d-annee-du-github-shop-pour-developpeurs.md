@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dmbhze6tgjeytwwn8s
 title: Le guide des cadeaux de fin d'année du GitHub Shop pour développeurs
 date: 2026-11-24T16:00:00.000Z
 source: The GitHub Blog

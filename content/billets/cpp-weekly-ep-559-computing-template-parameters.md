@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06w1qb1wvqgak4k3c7e
 title: C++ Weekly - Ep 559 - Computing Template Parameters
 date: 2026-11-16T16:29:49.000Z
 source: C++ Weekly

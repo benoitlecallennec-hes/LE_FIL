@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0fg0d4h34rdgxp8qb4s
 title: "`[[nodiscard]]` mal placé : MSVC l'ignore sans prévenir"
 date: 2026-11-17T21:50:10.000Z
 source: isocpp.org

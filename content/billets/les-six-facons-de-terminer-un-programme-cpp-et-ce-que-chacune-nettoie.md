@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0dwvpfycs9pw9whsjsz
 title: Les six façons de terminer un programme C++, et ce que chacune nettoie
 date: 2026-11-17T23:00:00.000Z
 source: sandordargo.com

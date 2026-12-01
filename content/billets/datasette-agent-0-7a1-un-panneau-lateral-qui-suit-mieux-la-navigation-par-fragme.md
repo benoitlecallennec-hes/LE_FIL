@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc08fyq2aq821fxw8px40
 title: "datasette-agent 0.7a1 : un panneau latéral qui suit mieux la navigation par fragments d'URL"
 date: 2026-11-24T03:45:57.000Z
 source: Simon Willison

@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0abetbv9w1bgpdg5fq2
 title: "Godot 4.8 beta 3 : surtout des corrections de régressions avant la phase RC"
 date: 2026-11-09T12:00:00.000Z
 source: godotengine.org

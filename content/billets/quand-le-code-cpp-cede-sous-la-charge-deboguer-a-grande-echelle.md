@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0gc0cnck57yxy7y4nb3
 title: "Quand le code C++ cède sous la charge : déboguer à grande échelle"
 date: 2026-11-24T16:00:09.000Z
 source: CppCon

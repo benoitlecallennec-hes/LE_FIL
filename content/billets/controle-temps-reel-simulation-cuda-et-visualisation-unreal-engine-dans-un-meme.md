@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06jtb3zch2jbkqg6j3g
 title: Contrôle temps réel, simulation CUDA et visualisation Unreal Engine dans un même cadre C++23
 date: 2026-11-16T15:00:32.000Z
 source: CppCon

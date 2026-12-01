@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc06zke2nnx749akmqh4c
 title: C++ Weekly - Ep 560 - Implicit vs Explicit Lambda Captures... Performance Difference?
 date: 2026-11-23T16:29:46.000Z
 source: C++ Weekly

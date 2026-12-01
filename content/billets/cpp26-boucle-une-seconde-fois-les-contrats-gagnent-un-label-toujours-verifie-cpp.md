@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc075yd95vdjndp7x4tbq
 title: "C++26 bouclé une seconde fois : les contrats gagnent un label « toujours vérifié », C++29 accueille `break label;`"
 date: 2026-11-21T13:39:38.000Z
 source: herbsutter.com

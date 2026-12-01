@@ -1,4 +1,5 @@
 ---
+uid: 01m88yc0bp53c5fkvhweekzs00
 title: Hugo 0.170.1 corrige une régression de performance liée à `return` dans les partials
 date: 2026-11-17T17:08:14.000Z
 source: Hugo News
